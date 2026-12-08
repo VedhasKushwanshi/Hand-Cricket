@@ -1,7 +1,5 @@
 # 🏏 Hand Cricket Game in C
 
-![Hand Cricket Banner](images/banner.png)
-
 A simple, console-based **Hand Cricket** game written in **C**. You play against the computer, just like the finger game played in school, with a toss, batting, bowling, runs and wickets.
 
 > 📚 Made as part of **Project Based Learning (PBL)**
