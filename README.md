@@ -1,1 +1,4 @@
 # Hand-Cricket
+How the game works: First there's a toss, where you pick Odd or Even, then you and the computer each choose a number, and the sum decides who wins the toss. The toss winner picks bat or bowl. During each innings, you enter a number from 1 to 6 and the computer picks one randomly. If both numbers are the same, the batsman is OUT. If not, the batsman's number is added to the score. Each side gets one wicket, and the team batting second has to beat the first score to win.
+
+What the code uses: The program is built from basic C concepts, which makes it easy to explain in your project viva. It uses scanf and printf for input and output, if-else for the toss and result, while loops for each innings, rand() and srand() to give the computer random numbers, and two small functions. getUserNumber() takes a valid number from 1 to 6, and playInnings() plays one full innings and returns the score.
