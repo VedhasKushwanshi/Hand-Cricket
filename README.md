@@ -13,7 +13,6 @@ A simple, console-based **Hand Cricket** game written in **C**. You play against
 | Field | Details |
 |-------|---------|
 | **Name** | Vedhas Kushwanshi |
-
 | **Language** | C |
 
 ---
