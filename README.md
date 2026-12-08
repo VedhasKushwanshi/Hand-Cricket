@@ -13,8 +13,7 @@ A simple, console-based **Hand Cricket** game written in **C**. You play against
 | Field | Details |
 |-------|---------|
 | **Name** | Vedhas Kushwanshi |
-| **Batch** | B-44 |
-| **SAP ID** | 590040045 |
+
 | **Language** | C |
 
 ---
